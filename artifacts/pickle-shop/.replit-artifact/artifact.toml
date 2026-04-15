@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Premium Pickle Shop"
+version = "1.0.0"
+id = "artifacts/pickle-shop"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19891
+
+[services.development]
+run = "pnpm --filter @workspace/pickle-shop run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pickle-shop", "run", "build" ]
+publicDir = "artifacts/pickle-shop/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19891"
+BASE_PATH = "/"

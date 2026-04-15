@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "roHqT9DhtXTiQMZUuBNIJ"
+uri = "file://artifacts/pickle-shop/public/hero.png"
+type = "image"
+title = "Premium pickle jars on table"
+
+[[generated]]
+id = "Pif9q-HsyTZHfT04abrAo"
+uri = "file://artifacts/pickle-shop/public/chilli.png"
+type = "image"
+title = "Chilli pickle jar"
+
+[[generated]]
+id = "uE4SW6Zp-sfxZD0Sz31fR"
+uri = "file://artifacts/pickle-shop/public/mango.png"
+type = "image"
+title = "Mango pickle jar"
+
+[[generated]]
+id = "GKta07z5QTSLnyaqu018B"
+uri = "file://artifacts/pickle-shop/public/lemon.png"
+type = "image"
+title = "Lemon pickle jar"
+
+[[generated]]
+id = "pwFT0BW6bvxLPXwKU1g9s"
+uri = "file://artifacts/pickle-shop/public/carrot.png"
+type = "image"
+title = "Carrot pickle jar"
+
+[[generated]]
+id = "lK06LD4j96p2hiBZRyi1b"
+uri = "file://artifacts/pickle-shop/public/cauliflower.png"
+type = "image"
+title = "Cauliflower pickle jar"
+
+[[generated]]
+id = "pnbj41-FwgddSXIk5OXFb"
+uri = "file://artifacts/pickle-shop/public/radish.png"
+type = "image"
+title = "Radish pickle jar"

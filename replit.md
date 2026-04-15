@@ -4,6 +4,10 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+- **Premium Pickle Shop** (`artifacts/pickle-shop`): React + Vite ecommerce storefront for six vegetable pickles with editable product/pricing data, quantity-based pricing, filtering, cart, and checkout-style summary.
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces
